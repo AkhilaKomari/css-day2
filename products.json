@@ -1,0 +1,65 @@
+{
+    "FV001": {
+        "id": "FV001",
+        "name": "Apples",
+        "price": 2.99,
+        "category": "Fruits & Vegetables",
+        "unit": "kg"
+    },
+    "FV002": {
+        "id": "FV002",
+        "name": "Bananas",
+        "price": 1.49,
+        "category": "Fruits & Vegetables",
+        "unit": "bunch"
+    },
+    "FV003": {
+        "id": "FV003",
+        "name": "Carrots",
+        "price": 0.99,
+        "category": "Fruits & Vegetables",
+        "unit": "kg"
+    },
+    "DE001": {
+        "id": "DE001",
+        "name": "Milk",
+        "price": 3.49,
+        "category": "Dairy & Eggs",
+        "unit": "liter"
+    },
+    "DE002": {
+        "id": "DE002",
+        "name": "Eggs",
+        "price": 2.99,
+        "category": "Dairy & Eggs",
+        "unit": "dozen"
+    },
+    "MP001": {
+        "id": "MP001",
+        "name": "Chicken Breast",
+        "price": 8.99,
+        "category": "Meat & Poultry",
+        "unit": "kg"
+    },
+    "BK001": {
+        "id": "BK001",
+        "name": "White Bread",
+        "price": 2.49,
+        "category": "Bakery",
+        "unit": "loaf"
+    },
+    "BV001": {
+        "id": "BV001",
+        "name": "Coffee",
+        "price": 5.99,
+        "category": "Beverages",
+        "unit": "250g"
+    },
+    "BV002": {
+        "id": "BV002",
+        "name": "Orange Juice",
+        "price": 3.49,
+        "category": "Beverages",
+        "unit": "1 liter"
+    }
+}

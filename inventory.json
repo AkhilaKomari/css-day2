@@ -1,0 +1,56 @@
+{
+    "FV001": {
+        "product_id": "FV001",
+        "quantity": 50,
+        "min_quantity": 10,
+        "last_restocked": "2024-01-01"
+    },
+    "FV002": {
+        "product_id": "FV002",
+        "quantity": 40,
+        "min_quantity": 10,
+        "last_restocked": "2024-01-01"
+    },
+    "FV003": {
+        "product_id": "FV003",
+        "quantity": 30,
+        "min_quantity": 10,
+        "last_restocked": "2024-01-01"
+    },
+    "DE001": {
+        "product_id": "DE001",
+        "quantity": 20,
+        "min_quantity": 5,
+        "last_restocked": "2024-01-01"
+    },
+    "DE002": {
+        "product_id": "DE002",
+        "quantity": 25,
+        "min_quantity": 5,
+        "last_restocked": "2024-01-01"
+    },
+    "MP001": {
+        "product_id": "MP001",
+        "quantity": 15,
+        "min_quantity": 5,
+        "last_restocked": "2024-01-01"
+    },
+    "BK001": {
+        "product_id": "BK001",
+        "quantity": 30,
+        "min_quantity": 10,
+        "last_restocked": "2024-01-01"
+    },
+    "BV001": {
+        "product_id": "BV001",
+        "quantity": 20,
+        "min_quantity": 5,
+        "last_restocked": "2024-01-01"
+    },
+    "BV002": {
+        "product_id": "BV002",
+        "quantity": 25,
+        "min_quantity": 5,
+        "last_restocked": "2024-01-01"
+    }
+}

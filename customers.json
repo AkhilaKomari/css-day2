@@ -1,0 +1,16 @@
+{
+    "CUST001": {
+        "id": "CUST001",
+        "name": "Alice Johnson",
+        "phone": "555-0101",
+        "email": "alice@email.com",
+        "loyalty_points": 150
+    },
+    "CUST002": {
+        "id": "CUST002",
+        "name": "Bob Smith",
+        "phone": "555-0102",
+        "email": "bob@email.com",
+        "loyalty_points": 75
+    }
+}

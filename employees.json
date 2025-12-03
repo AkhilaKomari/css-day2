@@ -1,0 +1,16 @@
+{
+    "EMP001": {
+        "id": "EMP001",
+        "name": "John Doe",
+        "position": "Manager",
+        "salary": 50000,
+        "phone": "555-0201"
+    },
+    "EMP002": {
+        "id": "EMP002",
+        "name": "Jane Smith",
+        "position": "Cashier",
+        "salary": 30000,
+        "phone": "555-0202"
+    }
+}

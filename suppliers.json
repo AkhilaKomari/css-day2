@@ -1,0 +1,21 @@
+{
+    "SUP001": {
+        "id": "SUP001",
+        "name": "Fresh Farms",
+        "contact": "555-0301",
+        "products_supplied": [
+            "FV001",
+            "FV002",
+            "FV003"
+        ]
+    },
+    "SUP002": {
+        "id": "SUP002",
+        "name": "Dairy Delight",
+        "contact": "555-0302",
+        "products_supplied": [
+            "DE001",
+            "DE002"
+        ]
+    }
+}
